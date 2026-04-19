@@ -1,0 +1,227 @@
+/* 1. CONFIGURACIÓN BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7eee4;
+    color: #4a3f35;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* 2. NAVEGACIÓN */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    align-items: center;
+    background: #f7eee4;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4a3f35;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* 3. HERO */
+.hero {
+    display: flex;
+    justify-content: center;
+    padding: 60px 10% 40px 10%;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.hero-text { flex: 1; min-width: 300px; text-align: left; }
+
+.tagline {
+    color: #a6734d;
+    font-weight: bold;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    margin: 10px 0;
+}
+
+.btn-main {
+    display: inline-block;
+    background: #a6734d;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.profile-circle {
+    width: 280px;
+    height: 280px;
+    background: linear-gradient(135deg, #d2b48c, #8b5a2b);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.profile-circle span {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+}
+
+/* 4. SECCIONES (BALANCE DE ESPACIOS) */
+section {
+    padding: 35px 10%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ESTILO DE TÍTULO UNIFICADO */
+h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem; /* El mismo tamaño que 'Aprendiendo y construyendo' */
+    margin-bottom: 15px;
+    color: #4a3f35;
+}
+
+.badges {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.badge {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* 5. TRABAJEMOS JUNTOS (ESTILO TÍTULO) */
+.line {
+    width: 100%;
+    height: 1px;
+    background: #dcd0c0;
+    margin: 15px 0;
+    max-width: 800px;
+}
+
+.social-links {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #4a3f35;
+    font-weight: 600;
+    font-size: 1.2rem;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #a6734d;
+    transform: translateY(-3px);
+}
+
+/* 6. PORTAFOLIO */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* 7. SUGERENCIAS */
+.comment-form {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input, textarea {
+    padding: 15px;
+    border: 1px solid #dcd0c0;
+    border-radius: 8px;
+    font-family: inherit;
+    width: 100%;
+}
+
+button {
+    background: #a6734d;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.user-comment {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    width: 100%;
+    max-width: 500px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margarys Pérez | Portafolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">M.P.P</div>
+        <ul class="nav-links">
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#sugerencias">Sugerencias</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="sobre-mi">
+        <div class="hero-container">
+            <div class="hero-text">
+                <p class="tagline">DESARROLLADORA WEB • SANTO DOMINGO</p>
+                <h1>Margarys Pérez Pirón</h1>
+                <p class="description">Creo páginas web modernas y funcionales para personas y negocios.</p>
+                <a href="#proyectos" class="btn-main">Ver mis proyectos →</a>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-circle">
+                    <span>MP</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="info-section">
+        <h2>Aprendiendo & construyendo</h2>
+        <div class="info-content">
+            <p>Soy estudiante de Ingeniería en Sistemas que ama el desarrollo web.</p>
+            <p>Me enfoco en crear sitios atractivos, rápidos y fáciles de usar.</p>
+            <p>Experta en HTML, CSS, JavaScript y WordPress.</p>
+        </div>
+        <div class="badges">
+            <span class="badge">🖥️ Diseño Web</span>
+            <span class="badge">🛒 Tiendas Online</span>
+            <span class="badge">📖 Blogs & Portafolios</span>
+        </div>
+    </section>
+
+    <section class="together-section" id="contacto">
+        <div class="line"></div>
+        <h3>Trabajemos juntos</h3>
+        <div class="social-links">
+            <a href="mailto:margarisperezpiron@gmail.com" target="_blank">📩 Escríbeme por Email</a>
+            <a href="https://instagram.com/margarys_piron" target="_blank">📸 Sígueme en Instagram</a>
+            <a href="https://github.com/margarisperezpiron-alt" target="_blank">💻 Mis proyectos en GitHub</a>
+        </div>
+        <div class="line"></div>
+    </section>
+
+    <section class="portfolio-section" id="proyectos">
+        <h2>Lo que puedo crear para ti</h2>
+        <div class="portfolio-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400" alt="Web">
+                <h4>Página Web Personal</h4>
+                <p>Tu espacio en internet</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400" alt="Tienda">
+                <h4>Sitio para Emprendimiento</h4>
+                <p>Venda tus productos online</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=400" alt="Blog">
+                <h4>Blog de Viajes</h4>
+                <p>Comparte tus aventuras</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400" alt="Landing">
+                <h4>Landing Page</h4>
+                <p>Para captar clientes</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="comments-section" id="sugerencias">
+        <div class="line"></div>
+        <h2>Sugerencias o comentarios</h2>
+        <p class="spark">¿Tienes una idea? Déjala aquí abajo 💡</p>
+        
+        <form class="comment-form" id="miFormulario">
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+            <textarea id="comentario" placeholder="Escribe tu idea o comentario.." required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <div class="display-comments" id="contenedorComentarios"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
